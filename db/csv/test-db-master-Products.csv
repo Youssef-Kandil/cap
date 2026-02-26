@@ -1,3 +1,3 @@
-ID,name,price,stock
-1,pro1,100,10
-2,pro2,200,20
+"ID",name,price,stock,description
+a4b616f9-e8ef-4ec3-b967-edcd80cc0b18,pro1,100,10,هلا
+b014e103-8442-4375-bb4b-1a729c90e19b,pro2,200,20,هلا

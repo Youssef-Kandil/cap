@@ -2,15 +2,16 @@ namespace test.db;
 
 context master {
     entity Users {
-        key ID    : Integer;
+        key ID    : UUID;
             name  : String;
             email : String;
     }
 
     entity Products {
-        key ID    : Integer;
+        key ID    : UUID;
             name  : String;
             price : Decimal;
+            description : localized String;
             stock : Integer;
     }
 
@@ -19,7 +20,7 @@ context master {
 
 context transaction {
     entity Orders {
-        key ID       : Integer;
+        key ID       : UUID;
             user     : Association to master.Users;
             product  : Association to master.Products;
             quantity : Integer;
